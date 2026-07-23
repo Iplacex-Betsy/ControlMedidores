@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ControlMedidores</string>
+    <string name="register_meter_title">Registro Medidor</string>
+    <string name="meter_label">N° medidor</string>
+    <string name="entered_reading_label">Lectura ingresada</string>
+    <string name="date_label">Fecha</string>
+    <string name="meter_type_label">Medidor de:</string>
+    <string name="service_water">Agua</string>
+    <string name="service_light">Luz</string>
+    <string name="service_gas">Gas</string>
+    <string name="register_measurement_button">Registrar medición</string>
+    <string name="empty_measurements">No hay mediciones registradas</string>
+</resources>

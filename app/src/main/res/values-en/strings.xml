@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ControlMedidores</string>
+    <string name="register_meter_title">Meter Record</string>
+    <string name="meter_label">Meter number</string>
+    <string name="entered_reading_label">Entered reading</string>
+    <string name="date_label">Date</string>
+    <string name="meter_type_label">Meter type:</string>
+    <string name="service_water">Water</string>
+    <string name="service_light">Light</string>
+    <string name="service_gas">Gas</string>
+    <string name="register_measurement_button">Register reading</string>
+    <string name="empty_measurements">No readings registered</string>
+</resources>
